@@ -1,0 +1,15 @@
+camelot-py==1.0.0
+gradio==5.23.1
+langchain==0.3.21
+langchain-chroma==0.2.2
+langchain_community==0.3.20
+langchain_core==0.3.48
+langchain_huggingface==0.1.2
+langchain_ollama==0.3.0
+pandas==2.2.3
+pdfplumber
+pytest==8.3.5
+sqlite_utils==3.38
+tiktoken==0.8.0
+chromadb==0.5.0
+numpy<2.0
